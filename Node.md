@@ -1,3 +1,5 @@
+# What is Node?
+
 Node.js is an open source server environment, in other words, it is a place you can run JavaScript outside the browser. There are better, more in depth answers to the question, but for now this will do. The goal here is to get you up and running.
 
 ## Installing Node
