@@ -36,7 +36,7 @@ $ a
 **To exit, you'll need to hit `Ctrl+c` twice**  
 *Generally when in doubt, mash `Ctrl+c` till things stop... if really in doubt try `Ctrl+d`*
 
-Now that node is installed and available on your system, you can start cracking on with learning some code! Please go back to [the main Readme](./README.me#Getting-started)
+Now that node is installed and available on your system, you can start cracking on with learning some code! Please go back to [the main Readme](https://github.com/AHDesigns/learn-you-a-javascript-for-great-good#getting-started-with-the-exercises)
 ## npm
 
 [npm](https://www.npmjs.com/) stands for `node package manager` and is, as the name implies, a large repository of node packages that can be imported into your node projects. npm will also glue your node project together via a `package.json`.  
